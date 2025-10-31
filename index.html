@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini John Game</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome to <span id="miniJohnName">Mini John</span></h1>
+  
+    <div>
+      <input id="nameInput" placeholder="Give Mini John a Name..." />
+      <button onclick="setMiniJohnName()">Save Name</button>
+    </div>
+  
+    <img id="miniJohn" src="imgs/miniJohn.png" alt="Mini John" />
+  
+    <p>Days cared for: <span id="days">0</span></p>
+    <button onclick="feedMiniJohn()">Feed Mini John</button>
+  
+    <p id="fact"></p>
+  </div>
+</body>
+</html>
